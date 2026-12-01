@@ -8,9 +8,8 @@ email: "francisco.glaubos@nca.ufma.br"
 orcid: "0000-0002-1357-1318"
 researchgate: "https://www.researchgate.net/profile/Francisco-Climaco"
 googleScholar: "https://scholar.google.com/citations?user=w1d8zboAAAAJ&hl=pt-BR"
-instagram: "[REQUIRED: Instagram handle or leave empty]"
-lattes:         ""
-linkedin: "[REQUIRED: LinkedIn profile URL]"
+lattes: "http://lattes.cnpq.br/1711180190759554"
+linkedin: "https://www.linkedin.com/in/glaubos-climaco"
 researchLines:
   - Investigación de Operaciones
   - Optimización
@@ -19,8 +18,7 @@ researchLines:
 highlights:
   - "Coautor del Mejor Artículo de ICEIS 2025 sobre optimización del despacho de camiones en el Puerto de Itaqui; el modelo reportado redujo la congestión hasta un 60%."
   - "Finalista en el proceso del Premio Investigador del Año de la UFMA de 2025, categoría Joven Investigador, Ciencias Exactas, Ciencias de la Tierra e Ingeniería."
+  - "Realizó posdoctorados en COPPE/UFRJ (Ingeniería de Transportes e Ingeniería de Sistemas y Computación), con proyectos aplicados en logística portuaria, comercialización de energía y asignación en salud."
 active: true
 lang: "es"
 ---
-
-[REQUIRED: Extended bio for the individual profile page.]
