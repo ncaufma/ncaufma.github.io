@@ -2,7 +2,7 @@
 name: "Vandécia Rejane Monteiro Fernandes"
 title: "Professor Adjunto"
 role: "Principal Investigator"
-photo: ""
+photo: "vandecia-fernandes.jpg"
 bio: "Professora da Universidade Federal do Maranhão (UFMA) cujos projetos oficiais concentram-se em inteligência artificial, aprendizado de máquina, aprendizado profundo e processamento de imagens médicas. Seus projetos incluem detecção e diagnóstico de condições oftalmológicas, pulmonares, odontológicas, gastrointestinais e outras patologias médicas, além de aplicações de processamento de linguagem natural e sistemas inteligentes para o setor público."
 email: "vandecia@nca.ufma.br"
 orcid: "0000-0002-4361-7874"
